@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amtali Insight</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.logo{
+font-size:70px;
+animation:float 3s ease-in-out infinite;
+}
+
+h1{
+font-size:55px;
+margin-top:15px;
+}
+
+p{
+font-size:20px;
+opacity:.9;
+margin-top:10px;
+max-width:700px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+background:#38bdf8;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+background:#0ea5e9;
+}
+
+section{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">📰</div>
+
+<h1>Amtali Insight</h1>
+
+<p>
+Official News & Information Platform from Bangladesh.
+Providing trusted local news, updates, reports and community information.
+</p>
+
+<a href="#about" class="btn">Explore More</a>
+
+</header>
+
+<section id="about" class="fade">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📰 Local News</h3>
+<p>
+Latest news and updates from Amtali and surrounding areas.
+</p>
+</div>
+
+<div class="card">
+<h3>📢 Public Information</h3>
+<p>
+Community announcements, events and important notices.
+</p>
+</div>
+
+<div class="card">
+<h3>📱 Mobile App</h3>
+<p>
+Official Android application available on Google Play Store.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<h2 class="section-title">Our Mission</h2>
+
+<div class="card">
+
+<p>
+Amtali Insight is committed to delivering accurate,
+reliable and timely information to our community.
+We aim to connect people through trusted journalism
+and digital technology.
+</p>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<h2 class="section-title">Developer Information</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Website</h3>
+<p>Official Developer Website</p>
+</div>
+
+<div class="card">
+<h3>AdMob Verified</h3>
+<p>app-ads.txt hosted for ad authorization.</p>
+</div>
+
+<div class="card">
+<h3>Google Play</h3>
+<p>Supporting Android application ecosystem.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Amtali Insight. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+
+document.querySelectorAll('.fade').forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
