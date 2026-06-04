@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy - Amtali Insight</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#fff;
+line-height:1.8;
+}
+
+.header{
+text-align:center;
+padding:80px 20px;
+}
+
+.header h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.header p{
+opacity:.8;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+margin-bottom:25px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+margin-top:50px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>Privacy Policy</h1>
+<p>Last Updated: June 2026</p>
+</div>
+
+<div class="container">
+
+<div class="card fade">
+<h2>Information Collection</h2>
+<p>
+Amtali Insight may collect limited information required to provide news services, improve user experience, and maintain application functionality.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Advertising</h2>
+<p>
+Our application may display advertisements through Google AdMob. Third-party advertisers may use cookies and device identifiers to provide personalized advertisements.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Analytics</h2>
+<p>
+We may collect anonymous usage statistics to understand app performance and improve our services.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Data Security</h2>
+<p>
+We implement appropriate security measures to protect user information from unauthorized access or disclosure.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Third-Party Services</h2>
+<p>
+Our application may use third-party services including Google Play Services, Firebase and AdMob.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Contact Us</h2>
+<p>
+Email: babujonsme@gmail.com
+<br>
+Website: https://babujonsme.github.io
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Amtali Insight. All Rights Reserved.
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+document.querySelectorAll('.fade').forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
