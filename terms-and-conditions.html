@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Terms & Conditions - Amtali Insight</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#020617,#0f172a);
+color:#fff;
+line-height:1.8;
+}
+
+.header{
+text-align:center;
+padding:80px 20px;
+}
+
+.header h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:20px;
+margin-bottom:25px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+margin-top:50px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>Terms & Conditions</h1>
+<p>Effective Date: June 2026</p>
+</div>
+
+<div class="container">
+
+<div class="card fade">
+<h2>Acceptance of Terms</h2>
+<p>
+By using Amtali Insight, you agree to comply with these Terms and Conditions.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Use of Content</h2>
+<p>
+All news, articles, images, and content published on Amtali Insight are protected by applicable copyright laws.
+</p>
+</div>
+
+<div class="card fade">
+<h2>User Responsibilities</h2>
+<p>
+Users must use the application responsibly and comply with all applicable laws and regulations.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Advertising Services</h2>
+<p>
+Advertisements displayed through Google AdMob and other advertising networks may be governed by their own policies.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Limitation of Liability</h2>
+<p>
+Amtali Insight shall not be liable for any direct or indirect damages resulting from the use of the application.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Changes to Terms</h2>
+<p>
+We reserve the right to update these Terms & Conditions at any time without prior notice.
+</p>
+</div>
+
+<div class="card fade">
+<h2>Contact Information</h2>
+<p>
+Email: babujonsme@gmail.com
+<br>
+Website: https://babujonsme.github.io
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Amtali Insight. All Rights Reserved.
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+document.querySelectorAll('.fade').forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
